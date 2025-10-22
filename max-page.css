@@ -12,4 +12,7 @@ body {
     padding: 40px;
 }
 
-.w
+.wrapper {
+    max-width: 600px;
+    margin: auto
+}

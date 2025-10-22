@@ -3,4 +3,16 @@ body {
 }
 
 .header {
-    background-color
+    background-color: #b9c2e2;
+    padding: 40px;
+}
+
+.main {
+    background-color: azure;
+    padding: 40px;
+}
+
+.wrapper {
+    max-width: 600px;
+    margin: auto;
+}

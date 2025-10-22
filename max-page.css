@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+}
+
+.header {
+    background-color: azure;
+    padding: 40px;
+}
+
+.main {
+    background-color: #ebe9ec;
+    padding: 40px;
+}
+
+.w
